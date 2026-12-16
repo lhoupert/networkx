@@ -1,2 +1,2 @@
-black==21.5b1
+black==26.10.1
 pre-commit~=2.12
